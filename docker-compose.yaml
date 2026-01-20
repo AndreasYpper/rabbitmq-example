@@ -11,6 +11,8 @@ services:
       RABBITMQ_DEFAULT_USER: demo
       RABBITMQ_DEFAULT_PASS: demo
       RABBITMQ_DEFAULT_VHOST: /
+      RABBITMQ_CONFIG_FILE: /etc/rabbitmq/rabbitmq
+      RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "-rabbitmq_managment load_definitions \"/etc/rabbitmq/definitions.json\""
     volumes:
       - ./rabbitmq.conf:/etc/rabbitmq/rabbitmq.conf
       - ./definitions.json:/etc/rabbitmq/definitions.json

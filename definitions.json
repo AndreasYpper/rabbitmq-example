@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "name": "demo@/mqtt-a",
+      "password": "demo",
+      "tags": ""
+    },
+    {
+      "name": "demo@/mqtt-b",
+      "password": "demo",
+      "tags": ""
+    },
+    {
+      "name": "demo",
+      "password": "demo",
+      "tags": "administrator"
+    }
+  ],
+  "vhosts": [
+    { "name": "/amqp" },
+    { "name": "/mqtt-a" },
+    { "name": "/mqtt-b" }
+  ],
+  "permissions": [
+    {
+      "user": "demo",
+      "vhost": "/amqp",
+      "configure": ".*",
+      "write": ".*",
+      "read": ".*"
+    },
+    {
+      "user": "demo@/mqtt-a",
+      "vhost": "/mqtt-a",
+      "configure": ".*",
+      "write": ".*",
+      "read": ".*"
+    },
+    {
+      "user": "demo@/mqtt-b",
+      "vhost": "/mqtt-b",
+      "configure": ".*",
+      "write": ".*",
+      "read": ".*"
+    }
+  ]
+}
